@@ -77,4 +77,7 @@ pub mod x86;
 #[cfg(target_arch = "x86_64")]
 pub mod x86_64;
 
+#[cfg(all(target_arch = "sbf", target_feature = "static-syscalls"))]
+pub mod sbf;
+
 pub mod probestack;
